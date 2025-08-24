@@ -1,0 +1,58 @@
+﻿@model OnlineQuizSystem.Models.Question
+@{
+    ViewData["Title"] = "Quiz Question";
+}
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow-lg rounded-4">
+                <div class="card-header bg-primary text-white text-center">
+                    <h4 class="mb-0">🧠 Quiz Question</h4>
+                    <div class="text-end mb-2 text-danger fw-bold">
+                        ⏳ Time: <span id="timer">30s left</span>
+                    </div>
+
+                </div>
+
+                <div class="card-body p-4">
+                    <h5 class="mb-4 text-dark">❓ @Model.Text</h5>
+
+                    <form method="post" asp-action="Question">
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="radio" id="optionA" name="SelectedAnswer" value="@Model.OptionA" required />
+                            <label class="form-check-label" for="optionA">@Model.OptionA</label>
+                        </div>
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="radio" id="optionB" name="SelectedAnswer" value="@Model.OptionB" />
+                            <label class="form-check-label" for="optionB">@Model.OptionB</label>
+                        </div>
+                        <div class="form-check mb-2">
+                            <input class="form-check-input" type="radio" id="optionC" name="SelectedAnswer" value="@Model.OptionC" />
+                            <label class="form-check-label" for="optionC">@Model.OptionC</label>
+                        </div>
+                        <div class="form-check mb-4">
+                            <input class="form-check-input" type="radio" id="optionD" name="SelectedAnswer" value="@Model.OptionD" />
+                            <label class="form-check-label" for="optionD">@Model.OptionD</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-success w-100">➡️ Submit Answer</button>
+                    </form>
+                </div>
+                <div class="card-footer text-muted text-center small">
+                    <script>
+                        let timeLeft = 30; // seconds per question
+                        const timerDisplay = document.getElementById("timer");
+
+                        const countdown = setInterval(() => {
+                            timeLeft--;
+                            timerDisplay.innerText = timeLeft + "s left";
+
+                            if (timeLeft <= 0) {
+                                clearInterval(countdown);
+                                document.querySelector("form").submit(); // auto-submit form
+                            }
+                        }, 1000);
+                    </script>

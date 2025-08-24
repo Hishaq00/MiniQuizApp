@@ -1,0 +1,197 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tulip\\source\\repos\\OnlineQuizSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{981663B5-44AE-4432-AFE5-A1A7EB9FDF5A}|OnlineQuizSystem\\OnlineQuizSystem.csproj|c:\\users\\tulip\\source\\repos\\onlinequizsystem\\onlinequizsystem\\views\\quiz\\question.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{981663B5-44AE-4432-AFE5-A1A7EB9FDF5A}|OnlineQuizSystem\\OnlineQuizSystem.csproj|solutionrelative:onlinequizsystem\\views\\quiz\\question.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{981663B5-44AE-4432-AFE5-A1A7EB9FDF5A}|OnlineQuizSystem\\OnlineQuizSystem.csproj|c:\\users\\tulip\\source\\repos\\onlinequizsystem\\onlinequizsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{981663B5-44AE-4432-AFE5-A1A7EB9FDF5A}|OnlineQuizSystem\\OnlineQuizSystem.csproj|solutionrelative:onlinequizsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{981663B5-44AE-4432-AFE5-A1A7EB9FDF5A}|OnlineQuizSystem\\OnlineQuizSystem.csproj|c:\\users\\tulip\\source\\repos\\onlinequizsystem\\onlinequizsystem\\views\\quiz\\result.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{981663B5-44AE-4432-AFE5-A1A7EB9FDF5A}|OnlineQuizSystem\\OnlineQuizSystem.csproj|solutionrelative:onlinequizsystem\\views\\quiz\\result.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{981663B5-44AE-4432-AFE5-A1A7EB9FDF5A}|OnlineQuizSystem\\OnlineQuizSystem.csproj|c:\\users\\tulip\\source\\repos\\onlinequizsystem\\onlinequizsystem\\controllers\\quizcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{981663B5-44AE-4432-AFE5-A1A7EB9FDF5A}|OnlineQuizSystem\\OnlineQuizSystem.csproj|solutionrelative:onlinequizsystem\\controllers\\quizcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{981663B5-44AE-4432-AFE5-A1A7EB9FDF5A}|OnlineQuizSystem\\OnlineQuizSystem.csproj|c:\\users\\tulip\\source\\repos\\onlinequizsystem\\onlinequizsystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{981663B5-44AE-4432-AFE5-A1A7EB9FDF5A}|OnlineQuizSystem\\OnlineQuizSystem.csproj|solutionrelative:onlinequizsystem\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{981663B5-44AE-4432-AFE5-A1A7EB9FDF5A}|OnlineQuizSystem\\OnlineQuizSystem.csproj|c:\\users\\tulip\\source\\repos\\onlinequizsystem\\onlinequizsystem\\models\\onlinequizdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{981663B5-44AE-4432-AFE5-A1A7EB9FDF5A}|OnlineQuizSystem\\OnlineQuizSystem.csproj|solutionrelative:onlinequizsystem\\models\\onlinequizdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{981663B5-44AE-4432-AFE5-A1A7EB9FDF5A}|OnlineQuizSystem\\OnlineQuizSystem.csproj|c:\\users\\tulip\\source\\repos\\onlinequizsystem\\onlinequizsystem\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{981663B5-44AE-4432-AFE5-A1A7EB9FDF5A}|OnlineQuizSystem\\OnlineQuizSystem.csproj|solutionrelative:onlinequizsystem\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{981663B5-44AE-4432-AFE5-A1A7EB9FDF5A}|OnlineQuizSystem\\OnlineQuizSystem.csproj|c:\\users\\tulip\\source\\repos\\onlinequizsystem\\onlinequizsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{981663B5-44AE-4432-AFE5-A1A7EB9FDF5A}|OnlineQuizSystem\\OnlineQuizSystem.csproj|solutionrelative:onlinequizsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{981663B5-44AE-4432-AFE5-A1A7EB9FDF5A}|OnlineQuizSystem\\OnlineQuizSystem.csproj|c:\\users\\tulip\\source\\repos\\onlinequizsystem\\onlinequizsystem\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{981663B5-44AE-4432-AFE5-A1A7EB9FDF5A}|OnlineQuizSystem\\OnlineQuizSystem.csproj|solutionrelative:onlinequizsystem\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{981663B5-44AE-4432-AFE5-A1A7EB9FDF5A}|OnlineQuizSystem\\OnlineQuizSystem.csproj|c:\\users\\tulip\\source\\repos\\onlinequizsystem\\onlinequizsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{981663B5-44AE-4432-AFE5-A1A7EB9FDF5A}|OnlineQuizSystem\\OnlineQuizSystem.csproj|solutionrelative:onlinequizsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{981663B5-44AE-4432-AFE5-A1A7EB9FDF5A}|OnlineQuizSystem\\OnlineQuizSystem.csproj|c:\\users\\tulip\\source\\repos\\onlinequizsystem\\onlinequizsystem\\onlinequizsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{981663B5-44AE-4432-AFE5-A1A7EB9FDF5A}|OnlineQuizSystem\\OnlineQuizSystem.csproj|solutionrelative:onlinequizsystem\\onlinequizsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\tulip\\source\\repos\\OnlineQuizSystem\\OnlineQuizSystem\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "OnlineQuizSystem\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\tulip\\source\\repos\\OnlineQuizSystem\\OnlineQuizSystem\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "OnlineQuizSystem\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T18:03:00.259Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\tulip\\source\\repos\\OnlineQuizSystem\\OnlineQuizSystem\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "OnlineQuizSystem\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\tulip\\source\\repos\\OnlineQuizSystem\\OnlineQuizSystem\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "OnlineQuizSystem\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T18:02:49.656Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Result.cshtml",
+              "DocumentMoniker": "C:\\Users\\tulip\\source\\repos\\OnlineQuizSystem\\OnlineQuizSystem\\Views\\Quiz\\Result.cshtml",
+              "RelativeDocumentMoniker": "OnlineQuizSystem\\Views\\Quiz\\Result.cshtml",
+              "ToolTip": "C:\\Users\\tulip\\source\\repos\\OnlineQuizSystem\\OnlineQuizSystem\\Views\\Quiz\\Result.cshtml",
+              "RelativeToolTip": "OnlineQuizSystem\\Views\\Quiz\\Result.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-29T18:01:29.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Question.cshtml",
+              "DocumentMoniker": "C:\\Users\\tulip\\source\\repos\\OnlineQuizSystem\\OnlineQuizSystem\\Views\\Quiz\\Question.cshtml",
+              "RelativeDocumentMoniker": "OnlineQuizSystem\\Views\\Quiz\\Question.cshtml",
+              "ToolTip": "C:\\Users\\tulip\\source\\repos\\OnlineQuizSystem\\OnlineQuizSystem\\Views\\Quiz\\Question.cshtml",
+              "RelativeToolTip": "OnlineQuizSystem\\Views\\Quiz\\Question.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAuwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-29T17:59:50.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "OnlineQuizDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\tulip\\source\\repos\\OnlineQuizSystem\\OnlineQuizSystem\\Models\\OnlineQuizDbContext.cs",
+              "RelativeDocumentMoniker": "OnlineQuizSystem\\Models\\OnlineQuizDbContext.cs",
+              "ToolTip": "C:\\Users\\tulip\\source\\repos\\OnlineQuizSystem\\OnlineQuizSystem\\Models\\OnlineQuizDbContext.cs",
+              "RelativeToolTip": "OnlineQuizSystem\\Models\\OnlineQuizDbContext.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAADwvx4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T17:54:05.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\tulip\\source\\repos\\OnlineQuizSystem\\OnlineQuizSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "OnlineQuizSystem\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\tulip\\source\\repos\\OnlineQuizSystem\\OnlineQuizSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "OnlineQuizSystem\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADQAAAAAAAAAAAAuwEQAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-29T16:40:47.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "QuizController.cs",
+              "DocumentMoniker": "C:\\Users\\tulip\\source\\repos\\OnlineQuizSystem\\OnlineQuizSystem\\Controllers\\QuizController.cs",
+              "RelativeDocumentMoniker": "OnlineQuizSystem\\Controllers\\QuizController.cs",
+              "ToolTip": "C:\\Users\\tulip\\source\\repos\\OnlineQuizSystem\\OnlineQuizSystem\\Controllers\\QuizController.cs",
+              "RelativeToolTip": "OnlineQuizSystem\\Controllers\\QuizController.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAuwIEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T16:06:49.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\tulip\\source\\repos\\OnlineQuizSystem\\OnlineQuizSystem\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "OnlineQuizSystem\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\tulip\\source\\repos\\OnlineQuizSystem\\OnlineQuizSystem\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "OnlineQuizSystem\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAuwDUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T16:05:59.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tulip\\source\\repos\\OnlineQuizSystem\\OnlineQuizSystem\\Program.cs",
+              "RelativeDocumentMoniker": "OnlineQuizSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\tulip\\source\\repos\\OnlineQuizSystem\\OnlineQuizSystem\\Program.cs",
+              "RelativeToolTip": "OnlineQuizSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-29T16:01:47.427Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\tulip\\source\\repos\\OnlineQuizSystem\\OnlineQuizSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "OnlineQuizSystem\\appsettings.json",
+              "ToolTip": "C:\\Users\\tulip\\source\\repos\\OnlineQuizSystem\\OnlineQuizSystem\\appsettings.json",
+              "RelativeToolTip": "OnlineQuizSystem\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAACDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-29T15:58:50.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OnlineQuizSystem.csproj",
+              "DocumentMoniker": "C:\\Users\\tulip\\source\\repos\\OnlineQuizSystem\\OnlineQuizSystem\\OnlineQuizSystem.csproj",
+              "RelativeDocumentMoniker": "OnlineQuizSystem\\OnlineQuizSystem.csproj",
+              "ToolTip": "C:\\Users\\tulip\\source\\repos\\OnlineQuizSystem\\OnlineQuizSystem\\OnlineQuizSystem.csproj",
+              "RelativeToolTip": "OnlineQuizSystem\\OnlineQuizSystem.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-06-29T15:53:26.555Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+﻿@{
+    ViewBag.Title = "Quiz Result";
+}
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+<div class="container mt-5">
+    <div class="text-center mb-4">
+        <h2 class="text-primary">🎉 Quiz Completed!</h2>
+        <p class="text-muted">Here’s how you performed</p>
+    </div>
+
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow rounded-4 border-0">
+                <div class="card-body p-5">
+                    <h4 class="mb-4 text-center text-success">📊 Performance Summary</h4>
+                    <ul class="list-group list-group-flush fs-5">
+                        <li class="list-group-item d-flex justify-content-between">
+                            <strong>Total Questions</strong> <span>@ViewBag.TotalQuestions</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <strong>Correct Answers</strong> <span class="text-success">@ViewBag.CorrectQuestions ✅</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <strong>Incorrect Answers</strong> <span class="text-danger">@ViewBag.IncorrectQuestions ❌</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <strong>Total Marks</strong> <span>@ViewBag.TotalMarks</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <strong>Marks Obtained</strong> <span>@ViewBag.ObtainedMarks</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <strong>Percentage</strong> <span>@ViewBag.Percentage %</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <strong>Remark</strong>
+                            <span class="fw-bold
+                                @(ViewBag.Remark == "Excellent" ? "text-success" :
+                                  ViewBag.Remark == "Good" ? "text-primary" :
+                                  ViewBag.Remark == "Average" ? "text-warning" : "text-danger")">
+                                @ViewBag.Remark
+                            </span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="text-center mt-4">
+                <a href="@Url.Action("SelectExam", "Quiz")" class="btn btn-primary rounded-pill px-4">🎯 Take Another Quiz</a>
+                <a href="@Url.Action("Logout", "Auth")" class="btn btn-outline-secondary rounded-pill ms-2">🚪 Logout</a>
+            </div>
+        </div>
+    </div>
+</div>
